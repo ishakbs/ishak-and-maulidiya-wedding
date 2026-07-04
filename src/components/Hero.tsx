@@ -2,33 +2,15 @@ import { ChevronDown } from "lucide-react";
 import { wedding } from "../data/wedding";
 import heroDesktop from "../assets/hero.png";
 import heroMobile from "../assets/mobile-floral-bg.png";
-import { useEffect, useRef } from "react";
-import quranAudio from "../assets/audio/quran-30-21.mp3";
+
 
 export default function Hero() {
-  const audioRef = useRef<HTMLAudioElement>(null);
-  useEffect(() => {
-  const playAudio = () => {
-    audioRef.current?.play().catch(() => {});
-    document.removeEventListener("click", playAudio);
-  };
-
-  document.addEventListener("click", playAudio);
-
-  return () => {
-    document.removeEventListener("click", playAudio);
-  };
-}, []);
+  
   return (
     <section
       id="hero"
       className="relative flex min-h-screen items-center justify-center overflow-hidden bg-[#FAF7F2] px-6"
     >
-      <audio
-        ref={audioRef}
-        src={quranAudio}
-        preload="auto"
-      />
       {/* Mobile Background */}
       <img
         src={heroMobile}
