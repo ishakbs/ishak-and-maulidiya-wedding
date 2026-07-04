@@ -30,7 +30,7 @@ export default function Hero() {
 
       {/* Main content */}
       <div className="relative z-10 max-w-3xl text-center">
-        <p className="mb-6 uppercase tracking-[0.4em] text-[#C8A34D]">
+        <p className="mb-6 uppercase tracking-[0.4em] text-[#6D1F2A]">
           Wedding Invitation
         </p>
 
