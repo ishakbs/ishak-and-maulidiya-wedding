@@ -3,7 +3,7 @@ export const wedding: WeddingData = {
   groom: "Ishak",
   bride: "Maulidiya",
 
-  weddingDate: new Date("2026-08-14T14:00:00+07:00"),
+  weddingDate: new Date("2026-08-16T07:00:00+07:00"),
   weddingDateText: "Friday, 14 August 2026",
 
   invitation:
@@ -25,13 +25,13 @@ export const wedding: WeddingData = {
   {
     icon: "🤍",
     title: "Wedding Day",
-    date: "14 August 2026",
+    date: "16 August 2026",
     description: "",
   },
 ],
 
 ceremony: {
-  date: "Friday, 14 August 2026",
+  date: "Friday, 16 August 2026",
   time: "2:00 PM WIB",
 
   venue: "GOR Gramapuri Persada",
