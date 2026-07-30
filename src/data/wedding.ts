@@ -32,7 +32,7 @@ export const wedding: WeddingData = {
 
 ceremony: {
   date: "Sunday, 16 August 2026",
-  time: "9:00 PM WIB",
+  time: "Aqad 9:00 AM WIB", "Reception 11:00 AM WIB",
 
   venue: "GOR Gramapuri Persada",
 
