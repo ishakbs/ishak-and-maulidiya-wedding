@@ -4,7 +4,7 @@ export const wedding: WeddingData = {
   bride: "Maulidiya",
 
   weddingDate: new Date("2026-08-16T07:00:00+07:00"),
-  weddingDateText: "Friday, 14 August 2026",
+  weddingDateText: "Sunday, 16 August 2026",
 
   invitation:
     "Together with our beloved families, we joyfully invite you to celebrate our wedding and share this unforgettable moment with us.",
