@@ -34,28 +34,6 @@ export default function Hero() {
           Wedding Invitation
         </p>
 
-        {/* Bismillah */}
-
-        <p className="mb-3 text-sm tracking-[0.2em] text-[#C8A34D] md:text-base">
-          بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
-        </p>
-
-        {/* Quran Verse */}
-
-        <p
-          dir="rtl"
-          className="mx-auto max-w-2xl text-base leading-8 text-[#6D1F2A] md:text-xl md:leading-10"
-        >
-          ﴿وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا
-          لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً
-          <br />
-          إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِقَوْمٍ يَتَفَكَّرُونَ﴾
-        </p>
-
-        <p className="mb-3 mt-2 text-xs uppercase tracking-[0.25em] text-[#C8A34D]">
-          Surah Ar-Rum (30:21)
-        </p>
-
         <h1 className="text-5xl font-semibold text-[#6D1F2A] md:text-7xl">
           {wedding.groom}
         </h1>
