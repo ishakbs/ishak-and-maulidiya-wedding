@@ -59,12 +59,14 @@ export default function Hero() {
         <h1 className="text-5xl font-semibold text-[#6D1F2A] md:text-7xl">
           {wedding.groom}
         </h1>
+        <h4>Putra ke-1 dari Bpk. Ibrahim Bousbia Salah dan Ibu Nadia Zouari Ahmed</h4>
 
         <div className="my-4 text-3xl text-[#C8A34D]">&</div>
 
         <h1 className="text-5xl font-semibold text-[#6D1F2A] md:text-7xl">
           {wedding.bride}
         </h1>
+        <h4>Putri ke-3 dari Bpk. Achsin Santosa dan Ibu Susi Nasta</h4>
 
         <div className="mx-auto my-8 h-px w-28 bg-[#C8A34D]" />
 
